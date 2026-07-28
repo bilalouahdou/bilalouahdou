@@ -79,20 +79,20 @@ A salon-focused management project with marketplace and operational workflows.
 <tr>
 <td width="50%">
 
-### [VPS Free](https://github.com/bilalouahdou/vpsfree)
+### [Edit Videos](https://github.com/bilalouahdou/edite-videos)
 
-Infrastructure and server-focused tooling for VPS workflows and experimentation.
+Video editing project focused on practical media creation workflows and tools.
 
-**Linux · VPS · Automation**
+**Video · Editing · Creative tools**
 
 </td>
 <td width="50%">
 
-### [GPU Server Tensor](https://github.com/bilalouahdou/gpu-server-tensort)
+### [VectoraHub](https://github.com/bilalouahdou/vectorahub)
 
-Python tooling and experiments for GPU-powered workloads.
+Vector-focused project for creating, organizing, and working with visual assets.
 
-**Python · GPU · Automation**
+**Vectors · Graphics · Creative tools**
 
 </td>
 </tr>
@@ -145,9 +145,18 @@ Python tooling and experiments for GPU-powered workloads.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=bilalouahdou&show_icons=true&hide_border=true&count_private=true&rank_icon=github" height="165" alt="Bilal's GitHub statistics">
+<a href="https://github.com/bilalouahdou">
+  <img src="https://img.shields.io/badge/GitHub-46%20repositories-181717?style=for-the-badge&logo=github" alt="GitHub repositories">
+</a>
+<a href="https://github.com/bilalouahdou?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-all%20projects-0e75b6?style=for-the-badge&logo=github" alt="Explore projects">
+</a>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bilalouahdou&layout=compact&hide_border=true&langs_count=8" height="165" alt="Bilal's top languages">
+<br><br>
+
+<a href="https://github.com/bilalouahdou?tab=overview">
+  View my contribution activity on GitHub →
+</a>
 
 </div>
 
