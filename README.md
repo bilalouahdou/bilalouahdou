@@ -2,14 +2,18 @@
 
 # Bilal Ouahdou
 
-### Senior Full-Stack Developer · Product Builder · Automation Engineer
+### Full-Stack Developer · Morocco
 
-I build reliable web products, business platforms, and automation tools with  
-**React**, **Laravel**, **Python**, and modern cloud infrastructure.
+**From idea. To real life.**
+
+I build complete web products.  
+Thoughtful interfaces, reliable systems, useful software.
+
+[Portfolio](https://www.bilalouahdou.dev/) · [Selected work](https://www.bilalouahdou.dev/work) · [About me](https://www.bilalouahdou.dev/about)
 
 <p>
   <a href="https://github.com/bilalouahdou?tab=repositories">
-    <img src="https://img.shields.io/badge/Projects-46-181717?style=for-the-badge&logo=github" alt="Projects">
+    <img src="https://img.shields.io/badge/Projects-Explore-181717?style=for-the-badge&logo=github" alt="Explore projects">
   </a>
   <a href="https://github.com/bilalouahdou">
     <img src="https://img.shields.io/github/followers/bilalouahdou?style=for-the-badge&logo=github&label=Followers" alt="Followers">
@@ -25,11 +29,13 @@ I build reliable web products, business platforms, and automation tools with
 
 ## About me
 
-- Full-stack developer focused on practical, production-ready software
-- Strong experience with React, Laravel, PHP, Python, APIs, and databases
-- Building SaaS products, dashboards, internal tools, and automation workflows
-- Interested in clean architecture, developer experience, infrastructure, and AI-assisted products
-- Open to useful collaborations and ambitious product ideas
+- Full-stack developer based in **Morocco**, building products from interfaces to backend systems
+- Started with studies in **Développement Informatique**, then continued through real projects and professional development work
+- Interested in **SaaS, startups, AI, and product thinking**
+- Currently developing my skills in **BI & Data Science**: Python, data analysis, statistics, and machine learning
+- Use **Codex and Claude** for research, exploration, implementation, and refinement, with human judgment throughout
+- Work and communicate in **English and Arabic**
+- Open to conversations with teams, clients, and collaborators
 
 ---
 
@@ -39,105 +45,91 @@ I build reliable web products, business platforms, and automation tools with
 <tr>
 <td width="50%">
 
-### [HookMessage](https://www.hookmessage.com/)
+### [Pixel2Vector](https://pixel2vector.com/)
 
-WhatsApp messaging operations platform for campaigns, contacts, and business communication.
+An image-to-vector SaaS that turns images into scalable vector graphics.
 
-**React · Laravel · APIs · SaaS**
-
-</td>
-<td width="50%">
-
-### [Sweets Ice](https://www.sweetsice.com/)
-
-Business management platform designed for commercial operations and daily workflows.
-
-**React · Laravel · PostgreSQL · Cloud**
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### [Maghrib Display](https://github.com/Next-Octet/maghrib-dispaly)
-
-Digital display and campaign management platform built for real-world business use cases.
-
-**React · Laravel · Admin systems**
+**My contribution:** Sole developer, building the complete product from the ground up: user experience, frontend, backend, database, and integrations, with an AI-assisted workflow.
 
 </td>
 <td width="50%">
 
-### [Salondesk](https://github.com/bilalouahdou/salondesk)
+### [TalentZoomer](https://talentzoomer.com/)
 
-A salon-focused management project with marketplace and operational workflows.
+A platform for exploring opportunities to work, study, and build a life in Germany.
 
-**PHP · Laravel · JavaScript**
+**My contribution:** Independently redesigned the entire website and developed the full CRM/ERP dashboard, including database design, backend logic, and frontend implementation.
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-### [Edit Videos](https://github.com/bilalouahdou/edite-videos)
+### [AutiCircle](https://auticircle.com/en)
 
-Video editing project focused on practical media creation workflows and tools.
+A care and support platform connecting families in Morocco with specialists, educators, and specialized centers.
 
-**Video · Editing · Creative tools**
+**My contribution:** End-to-end development, from the initial foundations to a complete platform spanning frontend, backend, and database.
 
 </td>
 <td width="50%">
 
-### [VectoraHub](https://github.com/bilalouahdou/vectorahub)
+### [MaghrebDisplay](https://maghrebdisplay.com/)
 
-Vector-focused project for creating, organizing, and working with visual assets.
+A digital outdoor advertising network connecting brands with audiences across Morocco.
 
-**Vectors · Graphics · Creative tools**
+**My contribution:** Developing the database, backend, frontend, and APIs end to end. **In progress.**
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+### [OmniSkool](https://omniskool.com/)
+
+A connected education platform for schools, education professionals, and their communities.
+
+**My contribution:** Selected, mid-sized development tasks within the existing school management system, supporting specific parts of the established codebase.
 
 </td>
 </tr>
 </table>
 
-[View all repositories →](https://github.com/bilalouahdou?tab=repositories)
+[Explore my portfolio →](https://www.bilalouahdou.dev/work) · [View all repositories →](https://github.com/bilalouahdou?tab=repositories)
 
 ---
 
 ## Tech stack
 
-### Frontend
+Tools chosen for the product.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+| Area | Tools |
+| --- | --- |
+| Interface | React · Next.js · HTML · CSS · JavaScript · TypeScript |
+| Backend | Fastify · Express · Laravel · Python · REST APIs · Stripe |
+| Data | PostgreSQL · MySQL · NoSQL · Supabase · Redis |
+| AI-assisted workflow | Codex · Claude |
 
-### Backend and data
+---
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+## How I build
 
-### Infrastructure and tools
+- **Design & build:** Responsive layouts, accessible interactions, and reusable components
+- **Engineer:** REST APIs, database design, business logic, and server-side validation
+- **Connect:** Authentication, permissions, billing, subscriptions, and third-party integrations
+- **Improve:** Debugging, performance improvements, and maintainable code
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=000)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+**Understand → Shape → Build → Refine**
+
+[More about my expertise →](https://www.bilalouahdou.dev/expertise)
 
 ---
 
 ## What I care about
 
-- Product thinking: turn real problems into useful software
-- Clean architecture: keep systems understandable and maintainable
-- Automation: remove repetitive work and improve operations
-- Performance: build fast experiences that scale
-- Ownership: ship, measure, improve, repeat
+- **Understand first:** Start with the problem, the users, and the product
+- **Build with purpose:** Connect thoughtful interfaces with reliable systems
+- **Keep improving:** Stay curious, refine what works, and learn what comes next
 
 ---
 
@@ -145,9 +137,6 @@ Vector-focused project for creating, organizing, and working with visual assets.
 
 <div align="center">
 
-<a href="https://github.com/bilalouahdou">
-  <img src="https://img.shields.io/badge/GitHub-46%20repositories-181717?style=for-the-badge&logo=github" alt="GitHub repositories">
-</a>
 <a href="https://github.com/bilalouahdou?tab=repositories">
   <img src="https://img.shields.io/badge/Explore-all%20projects-0e75b6?style=for-the-badge&logo=github" alt="Explore projects">
 </a>
@@ -166,17 +155,19 @@ Vector-focused project for creating, organizing, and working with visual assets.
 
 <div align="center">
 
+<a href="https://www.bilalouahdou.dev/">
+  <img src="https://img.shields.io/badge/Portfolio-bilalouahdou.dev-0e75b6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Bilal Ouahdou portfolio">
+</a>
 <a href="https://github.com/bilalouahdou">
   <img src="https://img.shields.io/badge/GitHub-bilalouahdou-181717?style=for-the-badge&logo=github" alt="GitHub">
-</a>
-<a href="https://www.hookmessage.com/">
-  <img src="https://img.shields.io/badge/Website-HookMessage-0e75b6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website">
 </a>
 
 <br><br>
 
-**Have an idea or a product challenge?**  
-Open an issue or reach out through my website.
+**Have a product in mind?**  
+Open to conversations about new web products, improving existing products, and working with your team.
+
+[Start a conversation on GitHub](https://github.com/bilalouahdou/bilalouahdou/issues)
 
 </div>
 
@@ -184,8 +175,8 @@ Open an issue or reach out through my website.
 
 <div align="center">
 
-### Thanks for visiting
+### Build. Learn. Repeat.
 
-*Building useful software, one shipped feature at a time.*
+*I build products. I keep learning.*
 
 </div>
